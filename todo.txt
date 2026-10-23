@@ -8,7 +8,7 @@ x 2026-10-13 (A) Draft Architectural Decision Record for Jev Cascade Triage in d
 x 2026-10-15 (A) Implement Pydantic v2 domain schemas matching openapi_unified.yaml in api/models/ +api @backend
 x 2026-10-15 (A) Implement IdentityProvider protocol, auth router, and users profile router in api/routers/ +api @auth
 x 2026-10-13 (A) Implement Sculptures read router with spatial coordinate serialization in api/routers/sculptures.py +api @backend
-(B) Implement Check-In verification engine with spatial distance threshold and cosine similarity threshold in api/services/checkin.py +api @backend
+x 2026-10-23 (B) Implement Check-In verification engine with spatial distance threshold and cosine similarity threshold in api/services/checkin.py +api @backend
 (B) Implement Check-In router with idempotency and streak tracking in api/routers/checkins.py +api @backend
 (B) Implement Jev lightweight triage adapter protocol and mock fallback in api/services/triage.py +api @ai
 (C) Implement consensus engine for multi-user spatial cluster voting in api/services/consensus.py +api @backend
